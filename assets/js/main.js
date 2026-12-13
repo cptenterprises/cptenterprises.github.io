@@ -183,4 +183,30 @@
       showToast('Opening your email app...');
     });
   }
+
+  // Android Closed Beta request composer
+  const betaForm = document.querySelector('[data-beta-form]');
+  if (betaForm) {
+    betaForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = betaForm.querySelector('#beta-email')?.value?.trim() || '';
+      const device = betaForm.querySelector('#beta-device')?.value?.trim() || '';
+      const note = betaForm.querySelector('#beta-note')?.value?.trim() || '';
+
+      const subject = '[PrepCart Beta] Android Closed Beta Request';
+      const bodyLines = [
+        'Hi CPT Enterprises,',
+        '',
+        'I would like to join the PrepCart Android Closed Beta!',
+        '',
+        `Google Play Email: ${email || '(enter your Google Play email)'}`,
+      ];
+      if (device) bodyLines.push(`Android Device: ${device}`);
+      if (note) bodyLines.push(`Notes: ${note}`);
+
+      const mailto = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+      window.location.href = mailto;
+      showToast('Opening your email app...');
+    });
+  }
 })();
