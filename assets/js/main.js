@@ -1,6 +1,6 @@
 /* CPT Enterprises — Interactive Enhancements */
 (() => {
-  const SUPPORT_EMAIL = 'coletew24077@gmail.com';
+  const SUPPORT_EMAIL = 'prepcart.support@gmail.com';
 
   // Toast helper
   let toastEl = null;

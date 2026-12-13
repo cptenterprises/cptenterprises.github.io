@@ -7,7 +7,7 @@ Static developer studio website for **CPT Enterprises**, featuring **PrepCart: M
 - `/prepcart/` — PrepCart: Meal Prep & Grocery Showcase
 - `/prepcart/privacy-policy/` — PrepCart Privacy Policy (Google Play Console URL)
 - `/privacy/` — CPT Enterprises Studio Privacy Policy
-- `/support/` — Support & Contact (`coletew24077@gmail.com`)
+- `/support/` — Support & Contact (`prepcart.support@gmail.com`)
 
 ## Deployment
 Designed for zero-build static hosting on **GitHub Pages** (serve directly from the `main` branch root `/`).
