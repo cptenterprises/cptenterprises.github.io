@@ -809,6 +809,12 @@ h4 {
   gap: 18px;
 }
 
+.gallery-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 16px;
+}
+
 .gallery-item {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -1261,7 +1267,8 @@ textarea.form-control {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .gallery-4 {
+  .gallery-4,
+  .gallery-5 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
